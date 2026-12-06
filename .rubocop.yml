@@ -22,6 +22,8 @@ RSpec/MultipleExpectations:
 
 RSpec/ExampleLength:
   Max: 6
+  Exclude:
+    - spec/rubocop/**/*.rb
 
 Metrics/BlockLength:
   Exclude:

@@ -79,6 +79,29 @@ Post.where("created_at >= ?", time) # => []
 Post.where("created_at >=": time) # => [#<Post id: 1, created_at: "2020-06-24 10:11:12.123000">]
 ```
 
+## RuboCop
+
+This gem ships a RuboCop cop, `PrettyComparator/PreferHashSyntax`, that detects
+`where` with SQL comparison placeholders and autocorrects them to the hash syntax.
+
+```yaml
+# .rubocop.yml
+require:
+  - rubocop/cop/pretty_comparator
+```
+
+```ruby
+# bad
+User.where("age >= ?", 18)
+User.where("id > ? AND id < ?", 10, 20)
+
+# good
+User.where("age >=": 18)
+User.where("id >": 10, "id <": 20)
+```
+
+Only `>`, `>=`, `<`, and `<=` joined by `AND` are detected.
+
 ## Development
 
 After checking out the repo, run `bin/setup` to install dependencies. Then, run `rake spec` to run the tests. You can also run `bin/console` for an interactive prompt that will allow you to experiment.
