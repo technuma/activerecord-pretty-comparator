@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    activerecord-pretty-comparator (0.1.1)
+    activerecord-pretty-comparator (0.2.0)
       activerecord (>= 6.1)
 
 GEM
@@ -140,7 +140,7 @@ DEPENDENCIES
 CHECKSUMS
   activemodel (8.1.2) sha256=e21358c11ce68aed3f9838b7e464977bc007b4446c6e4059781e1d5c03bcf33e
   activerecord (8.1.2) sha256=acfbe0cadfcc50fa208011fe6f4eb01cae682ebae0ef57145ba45380c74bcc44
-  activerecord-pretty-comparator (0.1.1)
+  activerecord-pretty-comparator (0.2.0)
   activesupport (8.1.2) sha256=88842578ccd0d40f658289b0e8c842acfe9af751afee2e0744a7873f50b6fdae
   appraisal (2.5.0) sha256=36989221be127913b0dba8d114da2001e6b2dceea7bd4951200eaba764eed3ce
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
